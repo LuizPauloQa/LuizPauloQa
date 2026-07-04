@@ -1,20 +1,20 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Luiz%20Paulo%20Sousa&fontSize=45&fontColor=fff&animation=twinkling&fontAlignY=38&desc=QA%20Engineer%20Sênior%20%7C%20AI%20Agents%20%7C%20SDD%20%7C%20Automação%20Back-end&descSize=17&descAlignY=58&descAlign=50" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:0a1628,100:0d2137&height=260&section=header&text=Luiz%20Paulo%20Sousa&fontSize=52&fontColor=58A6FF&animation=fadeIn&fontAlignY=38&desc=QA%20Engineer%20Sênior%20·%20AI%20Agents%20·%20SDD%20·%20Back-end%20Automation&descSize=18&descAlignY=57&descAlign=50&descColor=c9d1d9" width="100%"/>
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=720&lines=Java+·+Python+·+TypeScript+%7C+5%2B+anos+em+QA;AI+Agents+·+SDD+·+BDD+·+Kafka+·+CI%2FCD;Microsserviços+·+AWS+·+Observabilidade+%7C+BH+🇧🇷" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=Java+%C2%B7+Python+%C2%B7+TypeScript+%7C+5%2B+anos+em+QA;AI+Agents+%C2%B7+SDD+%C2%B7+BDD+%C2%B7+Kafka+%C2%B7+CI%2FCD;AWS+%C2%B7+Observabilidade+%C2%B7+Microsservicos+%7C+BH+Brasil" />
 </p>
 
 <p align="center">
   <a href="mailto:luizpauloinfo6@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
-  </a>
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>&nbsp;
   <a href="https://linkedin.com/in/luiz-paulosousa">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-  </a>
-  <img src="https://img.shields.io/badge/Belo%20Horizonte-MG%20Brasil-0D1117?style=flat-square&logo=googlemaps&logoColor=4285F4"/>
-  <img src="https://komarev.com/ghpvc/?username=LuizPauloQa&label=Visitas&color=58A6FF&style=flat-square"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>&nbsp;
+  <img src="https://img.shields.io/badge/%F0%9F%93%8D_Belo_Horizonte-MG_Brasil-1a1a2e?style=for-the-badge"/>&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=LuizPauloQa&label=Profile+Views&color=58A6FF&style=for-the-badge"/>
 </p>
 
 ---
@@ -130,12 +130,18 @@ Pioneiro em **SDD (Specification-Driven Development)**: suítes de testes com ra
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LuizPauloQa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizPauloQa&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</div>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=LuizPauloQa&theme=tokyonight&hide_border=true&locale=pt_BR" />
+  <img src="https://github-profile-trophy.vercel.app/?username=LuizPauloQa&theme=tokyonight&no-frame=true&column=6&margin-w=6&margin-h=6" width="100%" />
+
+  <br/>
+
+  <img src="https://streak-stats.demolab.com?user=LuizPauloQa&theme=tokyonight&hide_border=true&locale=pt_BR&date_format=j%20M%5B%20Y%5D" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=LuizPauloQa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" width="49%" />
+
+  <br/>
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LuizPauloQa&theme=tokyo-night&hide_border=true&area=true&area_color=58A6FF" width="100%" />
+
 </div>
 
 ---
